@@ -1,0 +1,32 @@
+# ============================================================
+# SQLAlchemy — Guia Completo
+# Dependências do projeto
+# ============================================================
+
+# Core — SQLAlchemy e extensões principais
+sqlalchemy>=2.0.0          # ORM + Core moderno
+alembic>=1.13.0            # Migrations de banco de dados
+greenlet>=3.0.0            # Necessário para async com SQLAlchemy
+
+# Bancos OLTP
+psycopg2-binary>=2.9.9     # Driver PostgreSQL
+pymysql>=1.1.0             # Driver MySQL
+# sqlite3 já vem com Python nativamente
+
+# Bancos Analytics
+duckdb>=0.10.0             # DuckDB — banco analítico embarcado
+duckdb-engine>=0.11.0      # Dialeto SQLAlchemy para DuckDB
+sqlalchemy-bigquery>=1.9.0 # Dialeto SQLAlchemy para BigQuery
+sqlalchemy-redshift>=0.8.14 # Dialeto SQLAlchemy para Redshift
+
+# Integração com Pandas
+pandas>=2.1.0              # Manipulação de dados
+numpy>=1.26.0              # Computação numérica
+
+# Async
+asyncpg>=0.29.0            # Driver async para PostgreSQL
+aiomysql>=0.2.0            # Driver async para MySQL
+aiosqlite>=0.19.0          # Driver async para SQLite
+
+# Utilitários
+python-dotenv>=1.0.0       # Carregar variáveis de ambiente do .env
